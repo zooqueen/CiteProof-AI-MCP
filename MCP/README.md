@@ -166,6 +166,7 @@ The suite uses an in-memory MCP client and an isolated data directory. These tes
 
 - [Full tool specification](docs/SPEC.md)
 - [Claude Science install and troubleshooting](docs/CLAUDE_SCIENCE.md)
+- [Cochrane benchmark protocol and scorer](benchmarks/PROTOCOL.md)
 - [Third-party notices](NOTICE.md)
 
 ## License
